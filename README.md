@@ -1,6 +1,6 @@
-# Titanic Assignment - Data Cleaning, Feature Engineering, and Feature Selection
+# Assignment 2 - Titanic Dataset
 
-This project completes Assignment 2 end-to-end using a structured project layout.
+
 
 ## Project Structure
 - `data/`
